@@ -1,0 +1,23 @@
+{
+  "id": "80a2d442f986",
+  "createdAt": "2026-01-20T14:51:20.010Z",
+  "glyphs": [
+    {
+      "id": "A100B",
+      "filename": "A100B.svg"
+    },
+    {
+      "id": "A105",
+      "filename": "A105.svg"
+    },
+    {
+      "id": "A101",
+      "filename": "A101.svg"
+    },
+    {
+      "id": "A101A",
+      "filename": "A101A.svg"
+    }
+  ],
+  "title": "Document with 4 glyphs"
+}
